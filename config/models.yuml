@@ -1,0 +1,5 @@
+[Employee]1-*[Assignment]
+[Shift]1-*[Assignment]
+[Employee]|name:string;position:string
+[Shift]|name:string;start_time:datetime;end_time:datetime
+[Assignment]|employee_id:integer;shift_id:integer
