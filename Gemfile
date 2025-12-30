@@ -3,7 +3,7 @@ source "https://rubygems.org"
 
 # Core Framework
 gem "rails", "~> 8.0.3"
-gem "pg", "~> 1.1"
+gem "pg", "~> 1.6"
 gem "puma", ">= 5.0"
 
 # Optional: JSON builder (we’re doing pure API so commented)
