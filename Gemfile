@@ -2,7 +2,7 @@
 source "https://rubygems.org"
 
 # Core Framework
-gem "rails", "~> 8.0.3"
+gem "rails", "~> 8.1.2"
 gem "pg", "~> 1.1"
 gem "puma", ">= 5.0"
 
